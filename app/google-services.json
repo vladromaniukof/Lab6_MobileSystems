@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623846155113",
+    "project_id": "lab6-vladyslav",
+    "storage_bucket": "lab6-vladyslav.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623846155113:android:b2d2f16ad1f1f58030d3f8",
+        "android_client_info": {
+          "package_name": "dev.RomaniukVladyslav.lab6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHXvuci5gct8xwgGz3znEWqy8ic5TGkPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
